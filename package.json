@@ -1,5 +1,5 @@
 {
-    "name": "browoserflightdatarecorder",
+    "name": "browserflightdatarecorder",
     "version": "3.2.1",
     "browserslist": [
         "defaults"
